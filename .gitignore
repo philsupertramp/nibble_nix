@@ -1,0 +1,11 @@
+*.model
+*.vocab
+*.jsonl
+*.pyc
+
+tiny_t5_de/
+
+clean_lines_base.txt
+
+.venv/
+wandb/
